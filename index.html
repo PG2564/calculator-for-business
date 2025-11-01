@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bank App Part 1 – Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <h2>💰 Bank App – Part 1</h2>
+
+        <div class="output" id="balance">R0.00</div>
+
+        <div class="form-control">
+            <label for="amount">Enter Amount</label>
+            <input type="number" id="amount" placeholder="Enter amount..." />
+        </div>
+
+        <div class="btns">
+            <button onclick="addMoney()">Add</button>
+            <button class="subtract" onclick="subtractMoney()">Subtract</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
